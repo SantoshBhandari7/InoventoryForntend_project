@@ -10,7 +10,7 @@ import toast from "react-hot-toast";
 import Input from "../ui/input.ui";
 import Button from "../ui/button.ui";
 
-const signUpForm = () => {
+const SignUpForm = () => {
   const router = useRouter();
   const {
     register,
@@ -43,7 +43,7 @@ const signUpForm = () => {
     mutate(data);
   };
   return (
-    <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-3">
+    <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-3.5">
       <Input
         register={register}
         name="full_name"
@@ -52,6 +52,7 @@ const signUpForm = () => {
         required
         type="text"
         placeholder="ram shah"
+        error={errors?.full_name?.message}
       />
 
       <Input
@@ -62,6 +63,7 @@ const signUpForm = () => {
         placeholder="ram@gmail.com"
         type="email"
         required
+        error={errors?.email?.message}
       />
 
       <Input
@@ -72,6 +74,7 @@ const signUpForm = () => {
         type="password"
         required
         placeholder="enter your password"
+        error={errors?.password?.message}
       />
 
       <Input
@@ -82,6 +85,7 @@ const signUpForm = () => {
         placeholder="981028382"
         label="Phone"
         type="text"
+        error={errors?.phone?.message}
       />
       <div>
         <Button
@@ -94,4 +98,4 @@ const signUpForm = () => {
   );
 };
 
-export default signUpForm;
+export default SignUpForm;

@@ -26,7 +26,7 @@ const Input = ({
     <div className="flex flex-col w-full">
       <div className="flex flex-row gap-0.5">
         <label className="font-bold text-md flex flex-row ">{label}</label>
-        {required && <FaStarOfLife />}
+        {required && <FaStarOfLife className="text-red-500 text-sm" />}
       </div>
       <input
         id={id}
