@@ -3,13 +3,13 @@ import React from "react";
 
 const AuthSection = () => {
   return (
-    <div className="flex justify-center gap-2">
+    <div className="flex justify-center items-center gap-2">
       <div
         title="profile"
-        className="h-16 w-16 rounded-full border border-sky-600 p-0.5 overflow-clip"
+        className="h-12 w-14 rounded-full border border-sky-600 p-0.5 overflow-clip"
       >
         <Image
-          src={"/"}
+          src={"/profile.png"}
           alt="profile image"
           width={600}
           height={600}
