@@ -1,5 +1,6 @@
 import About from "@/components/client/landing/about/page";
 import Hero from "@/components/client/landing/hero";
+import FeatureProduct from "@/components/client/landing/product";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
         <Hero />
       </section>
       <About />
+      <FeatureProduct />
     </main>
   );
 }
