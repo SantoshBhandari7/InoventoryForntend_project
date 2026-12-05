@@ -1,6 +1,5 @@
 "use client";
 import LoginForm from "@/components/common/form/login.form";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
@@ -8,7 +7,6 @@ import { BiArrowBack } from "react-icons/bi";
 
 const LoginPage = () => {
   const router = useRouter();
-  const queryClient = new QueryClient();
   return (
     <main className="min-h-screen flex justify-center items-center ">
       <section className="min-h-80 w-100 border rounded-lg px-6 py-2">
@@ -18,9 +16,7 @@ const LoginPage = () => {
           </h1>
           <p className="text-md font-normal text-gray-500">Welcome Back</p>
         </div>
-        <QueryClientProvider client={queryClient}>
-          <LoginForm />
-        </QueryClientProvider>
+        <LoginForm />
         <div className="text-center">
           <Link href={"/forgot-password"}>
             <p className="text-sm text-blue-500 mt-2">forgot password?</p>

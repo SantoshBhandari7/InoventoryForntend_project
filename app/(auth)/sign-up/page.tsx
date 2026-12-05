@@ -1,12 +1,10 @@
 "use client";
 import SignUpForm from "@/components/common/form/sign-up.form";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BiArrowBack } from "react-icons/bi";
 
 const SignUpPage = () => {
-  const queryClient = new QueryClient();
   const router = useRouter();
   return (
     <main className="min-h-screen flex justify-center items-center">
@@ -19,9 +17,8 @@ const SignUpPage = () => {
             Welcome to our website
           </p>
         </div>
-        <QueryClientProvider client={queryClient}>
-          <SignUpForm />
-        </QueryClientProvider>
+
+        <SignUpForm />
 
         <p className="text-center flex gap-1  justify-center pt-2">
           You have an already Account?
