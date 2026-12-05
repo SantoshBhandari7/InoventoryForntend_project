@@ -3,7 +3,7 @@ import NavLinks from "./nav-content";
 
 const NavBar = () => {
   return (
-    <nav className="hidden lg:flex h-18 w-full border-b border-gray-300 items-center px-18 justify-center shadow">
+    <nav className="hidden bg-white lg:flex h-14 w-full border-b border-gray-300 items-center px-18 py-1 justify-between shadow">
       <div className="h-16 w-fit flex items-center">
         <p className=" text-lg text-sky-600 font-bold">Inventory Shop</p>
       </div>
